@@ -19,7 +19,6 @@
   <a href="https://github.com/tavysmikael">
     <img src="https://img.shields.io/badge/GitHub-tavysmikael-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
   </a>
-  <img src="https://img.shields.io/badge/Graduation-2027-2563EB?style=for-the-badge" alt="Graduation 2027"/>
   <img src="https://img.shields.io/badge/Based_in-Brazil-009739?style=for-the-badge" alt="Brazil"/>
 </p>
 
