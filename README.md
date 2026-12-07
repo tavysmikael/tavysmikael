@@ -19,7 +19,6 @@
   <a href="https://github.com/tavysmikael">
     <img src="https://img.shields.io/badge/GitHub-tavysmikael-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
   </a>
-  <img src="https://img.shields.io/badge/Based_in-Brazil-009739?style=for-the-badge" alt="Brazil"/>
 </p>
 
 ---
@@ -39,7 +38,6 @@ I believe engineering is about more than writing code. It is about understanding
 complex problems, designing reliable solutions, and creating technology that
 has a meaningful impact on people, organizations, and society.
 
-- 🎓 Pursuing a degree in Computer Engineering.
 - 💻 Building software solutions for real-world challenges.
 - 🤖 Exploring artificial intelligence, robotics, and automation.
 - ⚙️ Interested in the integration of software, hardware, and intelligent systems.
